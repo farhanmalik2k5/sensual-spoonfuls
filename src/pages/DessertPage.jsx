@@ -61,10 +61,16 @@ export default function DessertPage() {
     );
   }
 
+  const hasSeparateInfoImage = Boolean(
+    dessert.cardImage &&
+    dessert.infoImage &&
+    dessert.cardImage !== dessert.infoImage
+  );
+
   /* ── Standalone Dead-End QR Nutrition Page ──────────────── */
   return (
     <div className="qr-nutrition-page page-enter" role="main" aria-labelledby="dessert-name">
-      <div className="container qr-nutrition-container">
+      <div className={`container qr-nutrition-container${hasSeparateInfoImage ? ' qr-nutrition-container--dual' : ''}`}>
         
         {/* Brand Header */}
         <header className="qr-nutrition__header">
@@ -85,15 +91,41 @@ export default function DessertPage() {
           <div className="gold-divider" role="separator" />
         </header>
 
-        {/* Primary Content: Nutritional Image */}
-        <div className="qr-nutrition__image-wrap">
-          <img
-            src={dessert.infoImage}
-            alt={dessert.infoImageAlt}
-            className="qr-nutrition__image"
-            loading="eager"
-            fetchpriority="high"
-          />
+        {/* Primary Content: Dessert Image & Nutritional Value Image */}
+        <div className={`qr-nutrition__media${hasSeparateInfoImage ? ' qr-nutrition__media--dual' : ''}`}>
+          {hasSeparateInfoImage ? (
+            <>
+              <figure className="qr-nutrition__image-wrap">
+                <img
+                  src={dessert.cardImage}
+                  alt={`${dessert.name} dessert cup`}
+                  className="qr-nutrition__image"
+                  loading="eager"
+                  fetchPriority="high"
+                />
+                <figcaption className="qr-nutrition__caption">The Dessert</figcaption>
+              </figure>
+              <figure className="qr-nutrition__image-wrap">
+                <img
+                  src={dessert.infoImage}
+                  alt={dessert.infoImageAlt}
+                  className="qr-nutrition__image"
+                  loading="eager"
+                />
+                <figcaption className="qr-nutrition__caption">Nutritional &amp; Ingredient Facts</figcaption>
+              </figure>
+            </>
+          ) : (
+            <figure className="qr-nutrition__image-wrap">
+              <img
+                src={dessert.cardImage || dessert.infoImage}
+                alt={dessert.infoImageAlt}
+                className="qr-nutrition__image"
+                loading="eager"
+                fetchPriority="high"
+              />
+            </figure>
+          )}
         </div>
 
         {/* Company Information Card */}

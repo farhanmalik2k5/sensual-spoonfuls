@@ -63,7 +63,7 @@ export const desserts = [
     slug: "caramel-opulence",
     tagline:
       "Salted caramel & cream cheesecake parfait over a buttery vanilla wafer crust.",
-    cardImage: "/assets/desserts/caramel-opulence.jpg",
+    cardImage: "/assets/desserts/caramel-opulence.png",
     infoImage: "/assets/desserts/caramel-opulence-info.jpg",
     infoImageAlt:
       "Nutrition facts and ingredient information for Caramel Opulence dessert cup by Sensual Spoonfuls. 360 calories per serving, approximately 5% ABV.",
@@ -76,7 +76,7 @@ export const desserts = [
     slug: "bbc",
     tagline:
       "A luscious layered cheesecake shooter with Bailey's, tropical coconut, and sweet banana.",
-    cardImage: "/assets/desserts/bbc.jpg",
+    cardImage: "/assets/desserts/bbc.png",
     infoImage: "/assets/desserts/bbc-info.jpg",
     infoImageAlt:
       "Nutrition facts and ingredient information for B.B.C. (Bailey's, Banana, Coconut) dessert cup by Sensual Spoonfuls. 340 calories per serving, approximately 5% ABV.",
@@ -89,7 +89,7 @@ export const desserts = [
     slug: "haunted-seduction",
     tagline:
       "Decadent layers of rich dark chocolate cheesecake, cherry cheesecake, and Oreo crumble, topped with a cherry.",
-    cardImage: "/assets/desserts/haunted-seduction.jpg",
+    cardImage: "/assets/desserts/haunted-seduction.png",
     infoImage: "/assets/desserts/haunted-seduction-info.jpg",
     infoImageAlt:
       "Nutrition facts and ingredient information for Haunted Seduction dessert cup by Sensual Spoonfuls. 300 calories per serving, approximately 5% ABV.",
@@ -101,8 +101,8 @@ export const desserts = [
     name: "Dirty Desires",
     slug: "dirty-desires",
     tagline: "Love at first bite. Indulge in every layer.",
-    cardImage: "/assets/desserts/dirty-desires.jpg",
-    infoImage: "/assets/desserts/dirty-desires-info.jpg",
+    cardImage: "/assets/desserts/dirty-desires.png",
+    infoImage: "/assets/desserts/dirty-desires.png",
     infoImageAlt:
       "Nutrition facts and ingredient information for Dirty Desires dessert cup by Sensual Spoonfuls. 320 calories per serving, approximately 5% ABV.",
     calories: 320,
@@ -125,8 +125,8 @@ export const desserts = [
     name: "Berry Naughty",
     slug: "berry-naughty",
     tagline: "The Berry best Kind of Trouble.",
-    cardImage: "/assets/desserts/Berry Naughty.png",
-    infoImage: "/assets/desserts/Berry Naughty.png",
+    cardImage: "/assets/desserts/berry-naughty.png",
+    infoImage: "/assets/desserts/berry-naughty.png",
     infoImageAlt:
       "Nutrition facts and ingredient information for Berry Naughty dessert cup by Sensual Spoonfuls. 310 calories per serving, approximately 5% ABV.",
     calories: 310,
@@ -137,8 +137,8 @@ export const desserts = [
     name: "Blow Job",
     slug: "blow-job",
     tagline: "The sweetest finish at the bar.",
-    cardImage: "/assets/desserts/Blowjob.png",
-    infoImage: "/assets/desserts/Blowjob.png",
+    cardImage: "/assets/desserts/blow-job.png",
+    infoImage: "/assets/desserts/blow-job.png",
     infoImageAlt:
       "Nutrition facts and ingredient information for Blow Job dessert cup by Sensual Spoonfuls. 330 calories per serving, approximately 5% ABV.",
     calories: 330,
@@ -149,8 +149,8 @@ export const desserts = [
     name: "Chateau Cherry",
     slug: "chateau-cherry",
     tagline: "Decadent dark chocolate and rich cherry layers.",
-    cardImage: "/assets/desserts/Chateau Cherry.png",
-    infoImage: "/assets/desserts/Chateau Cherry.png",
+    cardImage: "/assets/desserts/chateau-cherry.png",
+    infoImage: "/assets/desserts/chateau-cherry.png",
     infoImageAlt:
       "Nutrition facts and ingredient information for Chateau Cherry dessert cup by Sensual Spoonfuls. 320 calories per serving, approximately 5% ABV.",
     calories: 320,
@@ -161,8 +161,8 @@ export const desserts = [
     name: "Crimson Silk",
     slug: "crimson-silk",
     tagline: "Velvety strawberry and chocolate layers.",
-    cardImage: "/assets/desserts/Crimson Silk.png",
-    infoImage: "/assets/desserts/Crimson Silk.png",
+    cardImage: "/assets/desserts/crimson-silk.png",
+    infoImage: "/assets/desserts/crimson-silk.png",
     infoImageAlt:
       "Nutrition facts and ingredient information for Crimson Silk dessert cup by Sensual Spoonfuls. 300 calories per serving, approximately 5% ABV.",
     calories: 300,
@@ -173,8 +173,8 @@ export const desserts = [
     name: "Eclipse Reserve",
     slug: "eclipse-reserve",
     tagline: "Dark blackberry and rich chocolate luxury.",
-    cardImage: "/assets/desserts/Eclipse Reserve.png",
-    infoImage: "/assets/desserts/Eclipse Reserve.png",
+    cardImage: "/assets/desserts/eclipse-reserve.png",
+    infoImage: "/assets/desserts/eclipse-reserve.png",
     infoImageAlt:
       "Nutrition facts and ingredient information for Eclipse Reserve dessert cup by Sensual Spoonfuls. 310 calories per serving, approximately 5% ABV.",
     calories: 310,
@@ -185,8 +185,8 @@ export const desserts = [
     name: "Emerald Citrus Dream",
     slug: "emerald-citrus",
     tagline: "Bright citrus and creamy indulgence in every layer.",
-    cardImage: "/assets/desserts/Emerald Citrus.png",
-    infoImage: "/assets/desserts/Emerald Citrus.png",
+    cardImage: "/assets/desserts/emerald-citrus.png",
+    infoImage: "/assets/desserts/emerald-citrus.png",
     infoImageAlt:
       "Nutrition facts and ingredient information for Emerald Citrus Dream dessert cup by Sensual Spoonfuls. 290 calories per serving, approximately 5% ABV.",
     calories: 290,
@@ -197,8 +197,8 @@ export const desserts = [
     name: "Fat Tuesday Fantasy",
     slug: "fat-tuesday-fantasy",
     tagline: "A little sinful. A lot unforgettable.",
-    cardImage: "/assets/desserts/Fat Tuesday Fantasy.png",
-    infoImage: "/assets/desserts/Fat Tuesday Fantasy.png",
+    cardImage: "/assets/desserts/fat-tuesday-fantasy.png",
+    infoImage: "/assets/desserts/fat-tuesday-fantasy.png",
     infoImageAlt:
       "Nutrition facts and ingredient information for Fat Tuesday Fantasy dessert cup by Sensual Spoonfuls. 340 calories per serving, approximately 5% ABV.",
     calories: 340,
@@ -209,8 +209,8 @@ export const desserts = [
     name: "Forbidden Velvet Raspberry",
     slug: "forbidden-velvet-raspberry",
     tagline: "Tart raspberry compote over silky dark chocolate cheesecake.",
-    cardImage: "/assets/desserts/Forbidden Velvet Raspberry.png",
-    infoImage: "/assets/desserts/Forbidden Velvet Raspberry.png",
+    cardImage: "/assets/desserts/forbidden-velvet-raspberry.png",
+    infoImage: "/assets/desserts/forbidden-velvet-raspberry.png",
     infoImageAlt:
       "Nutrition facts and ingredient information for Forbidden Velvet Raspberry dessert cup by Sensual Spoonfuls. 310 calories per serving, approximately 5% ABV.",
     calories: 310,
@@ -221,8 +221,8 @@ export const desserts = [
     name: "Golden Mirage",
     slug: "golden-mirage",
     tagline: "Caramelized apple and cinnamon cream over a golden crust.",
-    cardImage: "/assets/desserts/Golden Mirage.png",
-    infoImage: "/assets/desserts/Golden Mirage.png",
+    cardImage: "/assets/desserts/golden-mirage.png",
+    infoImage: "/assets/desserts/golden-mirage.png",
     infoImageAlt:
       "Nutrition facts and ingredient information for Golden Mirage dessert cup by Sensual Spoonfuls. 330 calories per serving, approximately 5% ABV.",
     calories: 330,
@@ -233,8 +233,8 @@ export const desserts = [
     name: "Golden Shower",
     slug: "golden-shower",
     tagline: "Dripping in gold. Drenched in desire.",
-    cardImage: "/assets/desserts/Golden Shower.png",
-    infoImage: "/assets/desserts/Golden Shower.png",
+    cardImage: "/assets/desserts/golden-shower.png",
+    infoImage: "/assets/desserts/golden-shower.png",
     infoImageAlt:
       "Nutrition facts and ingredient information for Golden Shower dessert cup by Sensual Spoonfuls. 320 calories per serving, approximately 5% ABV.",
     calories: 320,
@@ -245,8 +245,8 @@ export const desserts = [
     name: "Island Bliss",
     slug: "island-bliss",
     tagline: "Sweet tropical pineapple and coconut bliss.",
-    cardImage: "/assets/desserts/Island Bliss.png",
-    infoImage: "/assets/desserts/Island Bliss.png",
+    cardImage: "/assets/desserts/island-bliss.png",
+    infoImage: "/assets/desserts/island-bliss.png",
     infoImageAlt:
       "Nutrition facts and ingredient information for Island Bliss dessert cup by Sensual Spoonfuls. 300 calories per serving, approximately 5% ABV.",
     calories: 300,
@@ -257,8 +257,8 @@ export const desserts = [
     name: "Kiss My Peach",
     slug: "kiss-my-peach",
     tagline: "A sweet Southern kiss with a naughty little twist.",
-    cardImage: "/assets/desserts/Kiss my Peach.png",
-    infoImage: "/assets/desserts/Kiss my Peach.png",
+    cardImage: "/assets/desserts/kiss-my-peach.png",
+    infoImage: "/assets/desserts/kiss-my-peach.png",
     infoImageAlt:
       "Nutrition facts and ingredient information for Kiss My Peach dessert cup by Sensual Spoonfuls. 295 calories per serving, approximately 5% ABV.",
     calories: 295,
@@ -269,8 +269,8 @@ export const desserts = [
     name: "Liberty Luxe",
     slug: "liberty-luxe",
     tagline: "Patriotic red, white, and blueberry layered indulgence.",
-    cardImage: "/assets/desserts/Liberty Luxe.png",
-    infoImage: "/assets/desserts/Liberty Luxe.png",
+    cardImage: "/assets/desserts/liberty-luxe.png",
+    infoImage: "/assets/desserts/liberty-luxe.png",
     infoImageAlt:
       "Nutrition facts and ingredient information for Liberty Luxe dessert cup by Sensual Spoonfuls. 310 calories per serving, approximately 5% ABV.",
     calories: 310,
@@ -281,8 +281,8 @@ export const desserts = [
     name: "Passion Breeze",
     slug: "passion-breeze",
     tagline: "Tropical passion fruit and toasted coconut parfait.",
-    cardImage: "/assets/desserts/Passion Breeze.png",
-    infoImage: "/assets/desserts/Passion Breeze.png",
+    cardImage: "/assets/desserts/passion-breeze.png",
+    infoImage: "/assets/desserts/passion-breeze.png",
     infoImageAlt:
       "Nutrition facts and ingredient information for Passion Breeze dessert cup by Sensual Spoonfuls. 290 calories per serving, approximately 5% ABV.",
     calories: 290,
@@ -293,8 +293,8 @@ export const desserts = [
     name: "Sinfully Spiced",
     slug: "sinfully-spiced",
     tagline: "Wrapped in spice, served with seduction.",
-    cardImage: "/assets/desserts/Sinfully Spiced.png",
-    infoImage: "/assets/desserts/Sinfully Spiced.png",
+    cardImage: "/assets/desserts/sinfully-spiced.png",
+    infoImage: "/assets/desserts/sinfully-spiced.png",
     infoImageAlt:
       "Nutrition facts and ingredient information for Sinfully Spiced dessert cup by Sensual Spoonfuls. 330 calories per serving, approximately 5% ABV.",
     calories: 330,
@@ -305,8 +305,8 @@ export const desserts = [
     name: "Take My Cherry",
     slug: "take-my-cherry",
     tagline: "Rich. Creamy. Decadent. A temptation in every bite.",
-    cardImage: "/assets/desserts/Take my Cherry.png",
-    infoImage: "/assets/desserts/Take my Cherry.png",
+    cardImage: "/assets/desserts/take-my-cherry.png",
+    infoImage: "/assets/desserts/take-my-cherry.png",
     infoImageAlt:
       "Nutrition facts and ingredient information for Take My Cherry dessert cup by Sensual Spoonfuls. 325 calories per serving, approximately 5% ABV.",
     calories: 325,
@@ -317,8 +317,8 @@ export const desserts = [
     name: "Tropical Sunset",
     slug: "tropical-sunset",
     tagline: "A sunset in a glass. Sweet, creamy, and unforgettable.",
-    cardImage: "/assets/desserts/Tropical Sunset.png",
-    infoImage: "/assets/desserts/Tropical Sunset.png",
+    cardImage: "/assets/desserts/tropical-sunset.png",
+    infoImage: "/assets/desserts/tropical-sunset.png",
     infoImageAlt:
       "Nutrition facts and ingredient information for Tropical Sunset dessert cup by Sensual Spoonfuls. 295 calories per serving, approximately 5% ABV.",
     calories: 295,
@@ -329,11 +329,76 @@ export const desserts = [
     name: "Tropical Treasure",
     slug: "tropical-treasure",
     tagline: "Bright. Creamy. Tropical. A layered escape in every bite.",
-    cardImage: "/assets/desserts/Tropical Treasure.png",
-    infoImage: "/assets/desserts/Tropical Treasure.png",
+    cardImage: "/assets/desserts/tropical-treasure.png",
+    infoImage: "/assets/desserts/tropical-treasure.png",
     infoImageAlt:
       "Nutrition facts and ingredient information for Tropical Treasure dessert cup by Sensual Spoonfuls. 300 calories per serving, approximately 5% ABV.",
     calories: 300,
+    abv: "~5%",
+    servingSize: "1 dessert cup (3 oz / 85 g)",
+  },
+  {
+    name: "Bourbon, Baileys & Bad Decisions",
+    slug: "bourbon-baileys-bad-decisions",
+    tagline:
+      "A bourbon pecan pie cheesecake dessert with Bailey's chocolate layers, buttery graham cracker crust, and crushed pecans on top.",
+    cardImage: "/assets/desserts/bourbon-baileys-bad-decisions.png",
+    infoImage: "/assets/desserts/bourbon-baileys-bad-decisions.png",
+    infoImageAlt:
+      "Nutrition facts and ingredient information for Bourbon, Baileys & Bad Decisions dessert cup by Sensual Spoonfuls. 350 calories per serving, approximately 5% ABV.",
+    calories: 350,
+    abv: "~5%",
+    servingSize: "1 dessert cup (3 oz / 85 g)",
+  },
+  {
+    name: "Midnight Seduction",
+    slug: "midnight-seduction",
+    tagline:
+      "Velvety champagne cheesecake and rich dark chocolate over chocolate cookie crumble, finished with whipped topping and edible gold.",
+    cardImage: "/assets/desserts/midnight-seduction.png",
+    infoImage: "/assets/desserts/midnight-seduction.png",
+    infoImageAlt:
+      "Nutrition facts and ingredient information for Midnight Seduction dessert cup by Sensual Spoonfuls. 320 calories per serving, approximately 5% ABV.",
+    calories: 320,
+    abv: "~5%",
+    servingSize: "1 dessert cup (3 oz / 85 g)",
+  },
+  {
+    name: "Mistletoe Temptation",
+    slug: "mistletoe-temptation",
+    tagline:
+      "A festive trio of pistachio, creamy white chocolate, and peppermint cheesecake, topped with pistachio pieces and white chocolate shavings.",
+    cardImage: "/assets/desserts/mistletoe-temptation.png",
+    infoImage: "/assets/desserts/mistletoe-temptation.png",
+    infoImageAlt:
+      "Nutrition facts and ingredient information for Mistletoe Temptation dessert cup by Sensual Spoonfuls. 320 calories per serving, approximately 5% ABV.",
+    calories: 320,
+    abv: "~5%",
+    servingSize: "1 dessert cup (3 oz / 85 g)",
+  },
+  {
+    name: "Wedding Cake",
+    slug: "wedding-cake",
+    tagline:
+      "Vanilla-almond cheesecake with a silky white chocolate center over buttery cake crumbs, finished with whipped topping and white chocolate curls.",
+    cardImage: "/assets/desserts/wedding-cake.png",
+    infoImage: "/assets/desserts/wedding-cake.png",
+    infoImageAlt:
+      "Nutrition facts and ingredient information for Wedding Cake dessert cup by Sensual Spoonfuls. 310 calories per serving, approximately 5% ABV.",
+    calories: 310,
+    abv: "~5%",
+    servingSize: "1 dessert cup (3 oz / 85 g)",
+  },
+  {
+    name: "Wicked Intentions",
+    slug: "wicked-intentions",
+    tagline:
+      "Rich dark chocolate and smooth orange cheesecake over a chocolate crumble crust, topped with orange compote and fresh orange peel.",
+    cardImage: "/assets/desserts/wicked-intentions.png",
+    infoImage: "/assets/desserts/wicked-intentions.png",
+    infoImageAlt:
+      "Nutrition facts and ingredient information for Wicked Intentions dessert cup by Sensual Spoonfuls. 310 calories per serving, approximately 5% ABV.",
+    calories: 310,
     abv: "~5%",
     servingSize: "1 dessert cup (3 oz / 85 g)",
   },
