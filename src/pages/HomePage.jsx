@@ -80,6 +80,52 @@ export default function HomePage() {
           }} />
         </section>
 
+        {/* ── WORKSHOP ──────────────────────────────────────────────── */}
+        <section
+          id="workshop"
+          className="workshop-section section"
+          aria-labelledby="workshop-heading"
+        >
+          <div className="container">
+            <div className="workshop-section__grid">
+              <div className="workshop-card">
+                <img
+                  src="/assets/workshop.jpg"
+                  alt="Santa Claus holding a dessert cup inside the Sensual Spoonfuls Workshop"
+                  className="workshop-card__image"
+                  width="920"
+                  height="1024"
+                  loading="lazy"
+                />
+              </div>
+
+              <div className="workshop-section__content">
+                <p className="section-label">Behind The Magic</p>
+                <h2 id="workshop-heading" className="section-heading">
+                  Sensual Spoonfuls Workshop
+                </h2>
+                <div className="gold-divider workshop-section__divider" role="separator" />
+                <p className="workshop-section__copy">
+                  Step inside the Sensual Spoonfuls Workshop, where every layered dessert cup
+                  is handcrafted with premium ingredients, velvety cream, and a touch of
+                  festive indulgence.
+                </p>
+                <a
+                  href="#menu"
+                  className="btn-primary"
+                  id="workshop-menu-btn"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    document.getElementById('menu')?.scrollIntoView({ behavior: 'smooth' });
+                  }}
+                >
+                  Explore the Menu
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* ── MENU ──────────────────────────────────────────────────── */}
         <section
           id="menu"
